@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Geografía de Encuentros — Piquer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="project-page" data-project="web" data-title="GEOGRAFÍA|DE ENCUENTROS">
+
+    <!-- Cursor personalizado -->
+    <div class="custom-cursor" aria-hidden="true">
+        <svg class="cursor-arrow" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M7 3V51L19 39L29 59L39 55L29 35L51 34Z"
+                fill="#f4f1e9"
+                stroke="#171717"
+                stroke-width="3"
+                stroke-linejoin="round"
+            />
+        </svg>
+    </div>
+
+    <header class="topbar proj-bar">
+        <a href="index.html" class="logo">PP<span>®</span></a>
+        <div class="topbar-center">PROYECTO <span class="proj-count"></span></div>
+        <a href="index.html#proyectos" class="contact-link back" data-cursor="VOLVER">← VOLVER</a>
+    </header>
+
+    <main class="proj">
+        <div class="proj-type"></div>
+        <h1 class="proj-title"></h1>
+        <dl class="proj-meta"></dl>
+
+        <!-- Vídeo o GIF del recorrido por la web. Cambia el nombre por el tuyo. -->
+        <figure class="slot wide hero-media" data-src="media/video/geografia-de-encuentros.mp4" data-alt="Recorrido por Geografía de Encuentros"></figure>
+
+        <div class="proj-text"></div>
+
+        <section class="steps">
+            <article class="step s1">
+                <div class="block-label">01 / EL MAPA</div>
+                <figure class="slot wide" data-src="media/img/geografia-01-mapa.jpg" data-alt="Mapa de Guatemala por departamentos"></figure>
+                <p>Mapa de Guatemala por departamentos, con el departamento resaltado y la lista para explorar.</p>
+            </article>
+
+            <article class="step s2">
+                <div class="block-label">02 / EL DEPARTAMENTO</div>
+                <figure class="slot wide" data-src="media/img/geografia-02-departamento.jpg" data-alt="Listado de proyecciones de Alta Verapaz"></figure>
+                <p>Listado de las proyecciones del departamento, con año, nombre y lugar, y una fotografía recortada con su silueta.</p>
+            </article>
+
+            <article class="step s3">
+                <div class="block-label">03 / LA FICHA</div>
+                <figure class="slot wide" data-src="media/img/geografia-03-ficha.jpg" data-alt="Ficha de una proyección"></figure>
+                <p>Ficha de la proyección: anfitrión, idioma de la región, película, director y país.</p>
+            </article>
+        </section>
+    </main>
+
+    <a href="#" class="proj-next" data-cursor="SIGUIENTE">
+        <span>SIGUIENTE PROYECTO →</span>
+        <strong class="proj-next-title"></strong>
+    </a>
+
+    <script src="js/common.js"></script>
+    <script src="js/page.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flyer Ixcanul — Piquer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="project-page" data-project="flyers-ixcanul">
+
+    <!-- Cursor personalizado -->
+    <div class="custom-cursor" aria-hidden="true">
+        <svg class="cursor-arrow" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M7 3V51L19 39L29 59L39 55L29 35L51 34Z"
+                fill="#f4f1e9"
+                stroke="#171717"
+                stroke-width="3"
+                stroke-linejoin="round"
+            />
+        </svg>
+    </div>
+
+    <header class="topbar proj-bar">
+        <a href="index.html" class="logo">PP<span>®</span></a>
+        <div class="topbar-center">PROYECTO <span class="proj-count"></span></div>
+        <a href="index.html#proyectos" class="contact-link back" data-cursor="VOLVER">← VOLVER</a>
+    </header>
+
+    <main class="proj">
+        <div class="proj-type"></div>
+        <h1 class="proj-title"></h1>
+        <dl class="proj-meta"></dl>
+
+        <div class="proj-text"></div>
+
+        <section class="versions" aria-label="Flyers por delante y por detrás">
+            <figure class="version v1">
+                <button class="flyer-card" type="button" aria-pressed="false" aria-label="Flyer naranja; pulsa para ver el póster de Ixcanul" data-flyer="naranja" data-poster="Ixcanul">
+                    <span class="flyer-card-inner">
+                        <span class="slot flyer-face flyer-front" data-src="media/img/flyer-naranja.jpg" data-alt="Anverso del flyer naranja, para comunidades"></span>
+                        <span class="slot flyer-face flyer-back" data-src="media/img/poster-naranja.jpg" data-alt="Póster de Ixcanul, reverso del flyer naranja"></span>
+                    </span>
+                </button>
+                <figcaption><b>NARANJA</b><span>Comunidades</span><span>Pulsa para ver el póster ↻</span></figcaption>
+            </figure>
+            <figure class="version v2">
+                <button class="flyer-card" type="button" aria-pressed="false" aria-label="Flyer rosa; pulsa para ver el póster de Temblores" data-flyer="rosa" data-poster="Temblores">
+                    <span class="flyer-card-inner">
+                        <span class="slot flyer-face flyer-front" data-src="media/img/flyer-rosa.jpg" data-alt="Anverso del flyer rosa, para estudiantes"></span>
+                        <span class="slot flyer-face flyer-back" data-src="media/img/poster-rosa.jpg" data-alt="Póster de Temblores, reverso del flyer rosa"></span>
+                    </span>
+                </button>
+                <figcaption><b>ROSA</b><span>Estudiantes</span><span>Pulsa para ver el póster ↻</span></figcaption>
+            </figure>
+            <figure class="version v3">
+                <button class="flyer-card" type="button" aria-pressed="false" aria-label="Flyer azul; pulsa para ver el póster de Rita" data-flyer="azul" data-poster="Rita">
+                    <span class="flyer-card-inner">
+                        <span class="slot flyer-face flyer-front" data-src="media/img/flyer-azul.jpg" data-alt="Anverso del flyer azul, para mujeres"></span>
+                        <span class="slot flyer-face flyer-back" data-src="media/img/poster-azul.jpg" data-alt="Póster de Rita, reverso del flyer azul"></span>
+                    </span>
+                </button>
+                <figcaption><b>AZUL</b><span>Mujeres</span><span>Pulsa para ver el póster ↻</span></figcaption>
+            </figure>
+            <figure class="version v4">
+                <button class="flyer-card" type="button" aria-pressed="false" aria-label="Flyer amarillo; pulsa para ver el póster de La Llorona" data-flyer="amarillo" data-poster="La Llorona">
+                    <span class="flyer-card-inner">
+                        <span class="slot flyer-face flyer-front" data-src="media/img/flyer-amarillo.jpg" data-alt="Anverso del flyer amarillo, para población indígena"></span>
+                        <span class="slot flyer-face flyer-back" data-src="media/img/poster-amarillo.jpg" data-alt="Póster de La Llorona, reverso del flyer amarillo"></span>
+                    </span>
+                </button>
+                <figcaption><b>AMARILLO</b><span>Población indígena</span><span>Pulsa para ver el póster ↻</span></figcaption>
+            </figure>
+        </section>
+
+        <section class="block flyer-copy">
+            <div class="block-label">01 / CUATRO VERSIONES, CUATRO PÚBLICOS</div>
+            <p>Las cuatro versiones comparten la información de Fundación Ixcanul, pero cambian de color y fotografía para dirigirse a distintos públicos: comunidades, estudiantes, mujeres y población indígena.</p>
+            <p>El reverso convierte cada programa de mano en un póster coleccionable de una película de Jayro Bustamante: <em>Ixcanul</em>, <em>Temblores</em>, <em>Rita</em> y <em>La Llorona</em>. Se imprimieron 1.000 ejemplares.</p>
+        </section>
+
+        <section class="block">
+            <div class="block-label">02 / UNA CADENA QUE SE COMPLETA</div>
+            <figure class="chain-art" aria-label="Las cuatro versiones de la cadena volcánica">
+                <div class="chain-panel is-revealed">
+                    <img src="media/img/cadena-volcanica-1.jpg" alt="Cadena volcánica, versión crema">
+                    <span class="chain-reveal" aria-hidden="true"></span>
+                </div>
+                <div class="chain-panel">
+                    <img src="media/img/cadena-volcanica-2.jpg" alt="Cadena volcánica, versión naranja">
+                    <span class="chain-reveal" aria-hidden="true"></span>
+                </div>
+                <div class="chain-panel">
+                    <img src="media/img/cadena-volcanica-3.jpg" alt="Cadena volcánica, versión rosa">
+                    <span class="chain-reveal" aria-hidden="true"></span>
+                </div>
+                <div class="chain-panel">
+                    <img src="media/img/cadena-volcanica-4.jpg" alt="Cadena volcánica, versión azul">
+                    <span class="chain-reveal" aria-hidden="true"></span>
+                </div>
+            </figure>
+            <div class="chain-hint" aria-hidden="true">PASA EL CURSOR PARA VERLAS <span>→</span></div>
+            <p class="flyer-copy chain-copy">Una línea de puntos recorre los flyers y dibuja la cadena volcánica de Guatemala. Al colocar las cuatro versiones juntas, los tramos se enlazan y la cadena aparece completa.</p>
+        </section>
+
+        <section class="block">
+            <div class="block-label">03 / LOS FLYERS EN LAS PROYECCIONES</div>
+            <p class="flyer-copy">Los programas de mano también acompañan las proyecciones y pasan de mano en mano.</p>
+            <div class="flyer-photo-gallery" aria-label="Fotografías de los flyers en las proyecciones">
+                <figure class="slot flyer-photo" data-src="media/img/flyer1.jpg" data-alt="Flyer en una proyección"></figure>
+                <figure class="slot flyer-photo" data-src="media/img/flyer2.jpg" data-alt="Flyer en una proyección"></figure>
+                <figure class="slot flyer-photo" data-src="media/img/flyer3.jpg" data-alt="Flyer en una proyección"></figure>
+                <figure class="slot flyer-photo" data-src="media/img/flyer4.jpg" data-alt="Flyer en una proyección"></figure>
+                <figure class="slot flyer-photo" data-src="media/img/flyer5.jpg" data-alt="Flyer en una proyección"></figure>
+                <figure class="slot flyer-photo" data-src="media/img/flyer6.jpg" data-alt="Flyer en una proyección"></figure>
+                <figure class="slot flyer-photo" data-src="media/img/flyer7.jpg" data-alt="Flyer en una proyección"></figure>
+                <figure class="slot flyer-photo" data-src="media/img/flyer8.jpg" data-alt="Flyer en una proyección"></figure>
+                <figure class="slot flyer-photo" data-src="media/img/flyer9.jpg" data-alt="Flyer en una proyección"></figure>
+            </div>
+        </section>
+    </main>
+
+    <a href="#" class="proj-next" data-cursor="SIGUIENTE">
+        <span>SIGUIENTE PROYECTO →</span>
+        <strong class="proj-next-title"></strong>
+    </a>
+
+    <script src="js/common.js"></script>
+    <script src="js/page.js"></script>
+
+</body>
+</html>
